@@ -1,0 +1,96 @@
+{
+  "repo_name": "idriss_jc",
+  "version": "1.0.0",
+  "description": "Comprehensive Sources for Anime & Movies - Clean Content",
+  "author": "Idriss",
+  "sources": [
+    {
+      "id": "anime_onsen",
+      "name": "AnimeOnsen",
+      "url": "https://animeonsen.com",
+      "lang": "Multi",
+      "type": "anime",
+      "safe": true
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "url": "https://anizone.to",
+      "lang": "Multi",
+      "type": "anime",
+      "safe": true
+    },
+    {
+      "id": "movy",
+      "name": "Movy",
+      "url": "https://movy.to",
+      "lang": "Multi",
+      "type": "movie",
+      "safe": true
+    },
+    {
+      "id": "stremio",
+      "name": "Stremio",
+      "url": "https://stremio.com",
+      "lang": "Multi",
+      "type": "multi",
+      "safe": true
+    },
+    {
+      "id": "anichi",
+      "name": "Anichi",
+      "url": "https://anichi.to",
+      "lang": "English",
+      "type": "anime",
+      "safe": true
+    },
+    {
+      "id": "animesogo",
+      "name": "AnimeSogo",
+      "url": "https://animesogo.net",
+      "lang": "English",
+      "type": "anime",
+      "safe": true
+    },
+    {
+      "id": "av1encodes",
+      "name": "AV1Encodes",
+      "url": "https://av1encodes.com",
+      "lang": "English",
+      "type": "movie",
+      "safe": true
+    },
+    {
+      "id": "movies_mod",
+      "name": "Movies Mod (MoviesMod)",
+      "url": "https://moviesmod.com",
+      "lang": "English",
+      "type": "movie",
+      "safe": true
+    },
+    {
+      "id": "streaming_unity_movie",
+      "name": "StreamingUnity (Movie)",
+      "url": "https://streamingunity.com",
+      "lang": "English",
+      "type": "movie",
+      "safe": true
+    },
+    {
+      "id": "streaming_unity_tv",
+      "name": "StreamingUnity (Tv)",
+      "url": "https://streamingunity.com",
+      "lang": "English",
+      "type": "tv",
+      "safe": true
+    },
+    {
+      "id": "uhd_movies",
+      "name": "UHD Movies",
+      "url": "https://uhdmovies.com",
+      "lang": "English",
+      "type": "movie",
+      "safe": true
+    }
+  ]
+}
